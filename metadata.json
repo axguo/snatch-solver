@@ -1,0 +1,7 @@
+{
+  "name": "Snatch Master",
+  "description": "Snap a photo of your Anagrams/Snatch game to instantly find the best moves and snatches using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
